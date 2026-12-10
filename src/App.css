@@ -1115,3 +1115,33 @@ footer small {
     opacity: 1;
   }
 }
+/* FIX: INTRODUCTION TEXT VISIBILITY */
+
+.intro {
+  background: #fffaf7 !important;
+}
+
+.intro h2 {
+  color: #2a211e !important;
+}
+
+.intro > p:last-child {
+  color: #65564e !important;
+}
+/* FIX: COLLECTION TEXT VISIBILITY */
+
+.collection {
+  background: #f4ece5 !important;
+}
+
+.section-heading h2 {
+  color: #2a211e !important;
+}
+
+.section-heading > p {
+  color: #65564e !important;
+}
+
+.section-heading .eyebrow {
+  color: #a47b4d !important;
+}
